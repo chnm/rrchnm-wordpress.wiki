@@ -1,4 +1,4 @@
-![Screenshot of staff page navigation in July 2016](http://chnm.gmu.edu/wiki/user-nav.png)
+<img src="http://chnm.gmu.edu/wiki/user-nav.png" style="max-width: 50%; height: auto;" title="Screenshot of staff page navigation in July 2016">
 
 The staff page navigation is powered by the User Tags plugin. Each filter is a taxonomy populated with predefined tags, present in the screenshot above. 
 
