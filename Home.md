@@ -1,1 +1,1 @@
-Welcome to the rrchnm2016 wiki!
+This is a resource for working on the Wordpress-powered RRCHNM website.
