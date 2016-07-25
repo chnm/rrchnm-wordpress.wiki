@@ -8,4 +8,6 @@ For users to appear in these filters, they must go to their individual user sett
 
 Clicking on 'Choose from the most popular [filter]' will show all the existing tags, and users should select any number of these tags that are applicable to themselves. 
 
-Alumni should only be tagged BY POSITION as Alumni (If you tag them by division or by role, they appear in the list of current staff)
+Alumni should only be tagged BY POSITION as Alumni (If you tag them by division or by role, they appear in the list of current staff). "Former" should be added to their job title.
+
+Affiliates should only be be tagged BY POSITION as Affiliates (If you tag them by division or by role, they appear in the list of current staff).
