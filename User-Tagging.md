@@ -7,3 +7,5 @@ For users to appear in these filters, they must go to their individual user sett
 ![User Tag interface screenshot](http://chnm.gmu.edu/wiki/user-tags.png)
 
 Clicking on 'Choose from the most popular [filter]' will show all the existing tags, and users should select any number of these tags that are applicable to themselves. 
+
+Alumni should only be tagged BY POSITION as Alumni (If you tag them by division or by role, they appear in the list of current staff)
