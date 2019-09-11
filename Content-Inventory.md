@@ -3,9 +3,11 @@
 Most of the homepage content is hard-coded. Update requests should be brought to the theme designer. Below is the content that can be managed through the Wordpress dashboard.
 
 **RRCHNM Events**
+
 This content is the latest post in the "Events" category.
 
 **News**
+
 This content is the latest post in the "News" category.
 
 **Featured Project**
