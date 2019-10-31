@@ -33,10 +33,16 @@ $affiliateIDs = get_objects_in_term( $affiliatedTerm->term_id, 'position' );
 ?>
 ```
 
+Each avatar links to Wordpress's `author.php` for its respective user.
+
 ## Individual Profile Pages
 
+The profile page is controlled by the theme's [`author.php`](https://github.com/chnm/rrchnm-wordpress/blob/master/author.php). Here is a listing of user data and the plugins that power them:
 
-
+Avatar: Cimy User Extra Fields
+Job Title: Cimy User Extra Fields
+Description: Default Wordpress user field
+Projects: Co-Authors Plus
 
 # What We Do
 
