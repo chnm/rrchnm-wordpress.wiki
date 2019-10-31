@@ -16,9 +16,31 @@ This is a randomly selected page in the "Featured" category.
 
 # Who We Are
 
-The introduction is the content of the "Who We Are" page. Each person on this page has a Wordpress user account. The filters on the left are managed by the User Tags plugin. [Read further documentation on managing users here.](https://github.com/chnm/rrchnm2016/wiki/User-Tagging)
+This listing of past and present RRCHNM members uses the ["Who We Are" custom page template, `staff.php`](https://github.com/chnm/rrchnm-wordpress/blob/master/staff.php).
+
+The introduction is the content of the "Who We Are" page, controlled by the default Wordpress editor. 
+
+Each person on this page has a Wordpress user account and is organized using the User Tags plugin. [Read further documentation on managing individual users here.](https://github.com/chnm/rrchnm2016/wiki/User-Tagging)
+
+The top-level filter headings on the left (division, role, position) are [hard-coded in the page template](https://github.com/chnm/rrchnm-wordpress/blob/master/staff.php#L24). The template then uses `get_terms([HEADING])` to [find and output the related user tags](https://github.com/chnm/rrchnm-wordpress/blob/master/staff.php#L24-L40).
+
+The avatars on the right are displayed by using `get_term_by()` to find a filter term, passing it to  `get_objects_in_term()` to create an array of the found users, then outputting them using custom function [`rrchnm_staff_member()`](https://github.com/chnm/rrchnm-wordpress/blob/master/functions.php#L91-L117). Affiliate and alumni users are identified using User Tags. The following snippet demonstrates how the page template creates an array of affiliate IDs: 
+
+```
+<?php 
+$affiliatedTerm = get_term_by('slug', 'affiliate', 'position');
+$affiliateIDs = get_objects_in_term( $affiliatedTerm->term_id, 'position' ); 
+?>
+```
+
+## Individual Profile Pages
+
+
+
 
 # What We Do
+
+This page uses the ["What We Do" custom page template, `projects.php`](https://github.com/chnm/rrchnm-wordpress/blob/master/staff.php).
 
 The introduction is the content of the "What We Do" page. Each project exists as its own page. The filters on the left are page categories. [Read further documentation on managing individual project pages here.](https://github.com/chnm/rrchnm2016/wiki/Populating-Project-Pages)
 
