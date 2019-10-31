@@ -1,1 +1,1 @@
-This is a resource for working on the Wordpress-powered RRCHNM website.
+This is the documentation for www.rrchnm.org's Wordpress theme. It provides instruction on how to populate the website, as well as information regarding the theme's custom functionality.
