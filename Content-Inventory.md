@@ -50,7 +50,11 @@ This page uses the ["What We Do" custom page template, `projects.php`](https://g
 
 The introduction is the content of the "What We Do" page, controlled by the default Wordpress editor. 
 
-The filters on the left are page categories. Each project exists as its own page. [Read further documentation on managing individual project pages here.](https://github.com/chnm/rrchnm2016/wiki/Populating-Project-Pages)
+[The filters on the left are a list of the child categories of the "Projects" category](https://github.com/chnm/rrchnm-wordpress/blob/master/projects.php#L3-L9). Each of the headings is a second-level child of "Projects", and the individual filters are third-level children.
+
+The projects on the right are organized with featured projects up top and the rest listed below. Featured projects are identified using the "featured" category. The project images are associated with the pages via the `post_thumbnail()` functionality. The descriptions are custom meta fields dedicated to providing succinct project descriptions to be used in similar listings.
+
+Each project exists as its own page. [Read further documentation on managing individual project pages here.](https://github.com/chnm/rrchnm2016/wiki/Populating-Project-Pages)
 
 # Work With Us
 
