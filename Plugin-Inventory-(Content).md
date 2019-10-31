@@ -12,6 +12,10 @@ This adds the date and time picker widgets to ACF, which we use for Events.
 
 This adds custom metadata fields to user profiles, specifically: user photos, job title, phone number, level.
 
+## Co-Authors Plus
+
+This enables pages to be associated with multiple authors.
+
 ## Contact Form 7
 
 This powers the form on "Work With Us".
