@@ -39,16 +39,18 @@ Each avatar links to Wordpress's `author.php` for its respective user.
 
 The profile page is controlled by the theme's [`author.php`](https://github.com/chnm/rrchnm-wordpress/blob/master/author.php). Here is a listing of user data and the plugins that power them:
 
-Avatar: Cimy User Extra Fields
-Job Title: Cimy User Extra Fields
-Description: Default Wordpress user field
-Projects: Co-Authors Plus
+* Avatar: Cimy User Extra Fields
+* Job Title: Cimy User Extra Fields
+* Description: Default Wordpress user field
+* Projects: Co-Authors Plus
 
 # What We Do
 
 This page uses the ["What We Do" custom page template, `projects.php`](https://github.com/chnm/rrchnm-wordpress/blob/master/staff.php).
 
-The introduction is the content of the "What We Do" page. Each project exists as its own page. The filters on the left are page categories. [Read further documentation on managing individual project pages here.](https://github.com/chnm/rrchnm2016/wiki/Populating-Project-Pages)
+The introduction is the content of the "What We Do" page, controlled by the default Wordpress editor. 
+
+The filters on the left are page categories. Each project exists as its own page. [Read further documentation on managing individual project pages here.](https://github.com/chnm/rrchnm2016/wiki/Populating-Project-Pages)
 
 # Work With Us
 
