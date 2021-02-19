@@ -1,6 +1,6 @@
 ### Categories
 
-Make sure to categorize your project appropriately. This will be what helps filter the project on 'What We do', and these categories serve as tag-like markers on the project page. Where applicable, you should define **content type**, what **division** produced it, who the **funders** are, and what **platform** was used. You can choose multiple categories under these headings. All the categories you can choose from are within the panel on the edit page.
+Make sure to categorize your project appropriately. This will be what helps filter the project on 'What We do', and these categories serve as tag-like markers on the project page. Where applicable, you should define **content type**, what **division** produced it, who the **funders** are, and what **platform** was used. You can choose multiple categories under these headings. All the categories you can choose from are within the panel on the edit page. This includes the **Featured** category for spotlighting projects.
 
 ![](http://chnm.gmu.edu/wiki/project-categories.png)
 
